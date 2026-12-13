@@ -1,0 +1,24 @@
+
+{
+    "name": "ziptool",
+    "version": "1.0.0",
+    "description": "A simple cross-platform ZIP CLI tool",
+    "main": "ziptool.js",
+    "bin": {
+      "ziptool": "./ziptool.js"
+    },
+    "scripts": {
+      "start": "node ziptool.js",
+      "help": "node ziptool.js help"
+    },
+    "keywords": ["zip", "compression", "extraction", "cli"],
+    "license": "MIT",
+    "dependencies": {
+      "archiver": "^7.0.1",
+      "commander": "^14.0.0",
+      "chalk": "^4.1.2",
+      "yauzl": "^3.2.0"
+    }
+  }
+  
+  
